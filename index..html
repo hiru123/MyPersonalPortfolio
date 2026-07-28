@@ -1,0 +1,106 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+       <title> My Personal Portfolio </title> 
+       <link rel="stylesheet" href="style.css" type="text/css"/>
+       <link rel="stylesheet" 
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   
+    </head>
+    <body>
+        <header>
+            
+            <nav>
+                <h2 id="logo">Hiral Parekh</h2>
+                <ul class="nav-items" id="nav_link">
+                    <li class="nav-item"><a href="#about_me">About me</a></li>
+                    <li class="nav-item"><a href="#skills">Skills</a></li>
+                    <li class="nav-item"><a href="#project">Projects</a></li>
+                    <li class="nav-item"><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="menuToggle">☰</div>
+            </nav>
+        </header>
+        <main>
+            <!--About me section-->
+            <section id="about_me">
+               
+                <div class="about-container">
+                     <img src="Resources/Images/20190622_134237.jpg" alt="Hero Image" class="hero-image"/>
+                      
+                    <div class="about_text-container">
+                        <h2>About Me</h2>
+                        <p> I am a dedicated web developer focused on creating responsive, user‑friendly and visually appealing websites.</p>
+                        <p>I work with HTML, CSS, JavaScript and Git, and GitHub I’m continuously expanding my knowledge in modern web development tools.</p>
+                        <p>I enjoy solving problems, learning new techniques and building projects that demonstrate my growth.</p>
+                        <button type="button" id="hireButton" class="btn">Hire Me</button>
+                    </div>
+                </div>
+            </section>
+            <!--Project section-->
+            <section id="project">
+                <h2>Projects</h2>
+                <div class="project-container">
+
+                    <div class="card">
+                        <h3>Portfolio Website</h3>
+                            <p>A responsive portfolio website showcasing my projects and skills.</p>
+                               <a id="mybtn1" class="btn">More Info...</a>
+                    </div>
+
+                    <div class="card">
+                        <h3>Fashion Beauty </h3>
+                            <p>Using flexbox and google fonts ,deploy projects using Git and GitHub</p>
+                                <!--<button type="button" id="view">View Details</button>-->
+                                <a id="mybtn2" class="btn">More Info...</a>
+                    </div>
+                     <div class="card">
+                        <h3>TeaCozy project</h3>
+                            <p>Used html,css,deploy project using Git and GitHub</p>
+                                <a id="mybtn3" class="btn">More Info...</a>
+                    </div>
+                </div>
+            </section>
+            
+            <!--Skill Section-->
+            
+            <section id="skills">
+                <h2>Skills</h2>
+                <div id="skill_container">
+                    <i class="fab fa-html5"></i>
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-js"></i>
+                    <i class="fa-brands fa-git"></i>
+                    <i class="fa-brands fa-bootstrap"></i>
+                </div>
+            </section>
+
+            <!--Contact Section-->
+            
+            <section id="contact">
+                
+                  <div class="form_container">
+                    
+                    <form id="contactForm">
+                        <h2>Contact</h2>
+                        <label for="name">Name:</label>
+                            <input type="text" id="name" placeholder="Your Name">
+                        <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="Your Email">
+                        <label for="message">Message:</label>
+                            <textarea id="message" placeholder="Your Message"></textarea>
+                            <button type="submit" class="btn">Send Message</button>
+                    </form>
+                    </div>
+                        <p id="formStatus">  </p>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>&copy; <span id="year"></span> Hiral Parekh. Built with HTML,CSS,JavaScript,GitHub.</p>
+        </footer>
+            <script src="script.js"></script>
+    </body>
+</html>
